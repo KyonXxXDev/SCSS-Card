@@ -1,0 +1,16 @@
+{
+  "name": "legacycard",
+  "version": "1.0.0",
+  "description": "1. ¿Por qué conviene separar estructura, archivo fuente y archivo compilado?",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "sass": "1.99.0"
+  }
+}

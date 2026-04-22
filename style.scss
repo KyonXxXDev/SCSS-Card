@@ -1,0 +1,127 @@
+/*
+Comando para escucha activa al cambiar algo en el archivo SCSS
+npx sass --watch style.scss style.css
+*/
+
+
+/*
+    Creación de variables
+*/
+$primary: #1d4ed8;
+$space: 16px;
+$radius: 12px;
+
+$bg-body: #f4f6f8;
+$text: #334155;
+
+$bg-card: #ffffff;
+$border-card: 1px solid #dcdcdc;
+
+$bg-card-2: #56737e;
+$secondary: #dfb76c;
+
+$btn-text: #ffffff;
+$shadow: 0 10px 10px 2px #00000014;
+
+
+/*
+    Reset de estilos
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*
+    Definición del body, centrando los elementos en el body con FlexBOX
+*/
+body {
+    font-family: Arial, sans-serif;
+    background: $bg-body;
+    color: $text;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*
+    Definición de un contenedor para que la altura de las tarjetas sea la misma
+*/
+
+.container {
+    display: flex;
+    gap: $space;
+}
+
+/*
+    Definición de la tarjeta, con sus estilos y propiedades usando variables con preprocesadores
+    Utilizamos FlexBOX para las tarjetas tengan la misma distribución.
+    Anidando que el bóton se encuentre en la parte inferior derecha con align-self.
+*/
+.card {
+    padding: $space;
+    border: $border-card;
+    border-radius: $radius;
+    background: $bg-card;
+    max-width: 320px;
+    box-shadow: $shadow;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    h3 {
+        color: $primary;
+    }
+
+    p {
+        color: $text;
+    }
+
+    .btn {
+        background: $primary;
+        color: $btn-text;
+    }
+}
+
+/*
+    Segunda tarjeta con estilos diferentes
+*/
+.c2 {
+    h3 {
+        color: $secondary;
+    }
+
+    p {
+        color: $text;
+    }
+
+    .btn {
+        background: $secondary;
+        color: $btn-text;
+    }
+}
+
+
+h3 {
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 14px;
+    text-decoration: none;
+    border-radius: $radius;
+    align-self: flex-end;
+    transition: all 0.5s ease;
+}
+
+.btn:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
